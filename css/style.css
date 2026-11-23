@@ -1,0 +1,61 @@
+/* ----- Colors and Fonts ----- */
+:root {
+    --purple: #3F2A64;
+    --cream: #FFF8EC;
+    --yellow: #FFD966;
+    --lavender: #CDB8F0;
+    --white: #FFFFFF;
+    --headfont: 'Quicksand', sans-serif;
+    --bodyfont: 'Poppins', sans-serif;
+}
+
+/* ----- General ----- */
+
+body {
+    margin: 0;
+    font-family: var(--bodyfont);
+    color: var(--purple);
+}
+
+h1, h2, h3 {
+    font-family: var(--headfont)
+}
+
+/* ----- Header/Navigation ----- */
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--purple);
+    padding: 5px 70px;
+    font-family: var(--headfont);
+    
+    
+}
+.site-header .nav-logo {
+    font-size: 25px;
+    font-weight: 700;
+    text-decoration: none;
+    color: var(--cream);   
+}
+.site-header .nav-logo .l {
+    color: var(--yellow);
+}
+.site-header .nav-logo .k {
+    color: var(--lavender);
+}
+.site-header nav a {
+    font-weight: 600;
+    color: var(--cream);
+    text-decoration: none;
+}
+.site-header ul { 
+    list-style: none;
+    display: flex; 
+    gap: 22px; 
+}
+
