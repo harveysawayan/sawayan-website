@@ -17,7 +17,7 @@ body {
     color: var(--purple);
 }
 
-h1, h2, h3 {
+h1, h2, h3, .btn {
     font-family: var(--headfont)
 }
 
@@ -27,14 +27,13 @@ h1, h2, h3 {
     top: 0;
     left: 0;
     right: 0;
+    z-index: 20;
     display: flex;
     align-items: center;
     justify-content: space-between;
     background-color: var(--purple);
     padding: 5px 70px;
     font-family: var(--headfont);
-    
-    
 }
 .site-header .nav-logo {
     font-size: 25px;
@@ -59,3 +58,64 @@ h1, h2, h3 {
     gap: 22px; 
 }
 
+/* ----- Top of the Site ----*/
+.site-top {
+    background: 
+        linear-gradient(rgba(20, 12, 40, 0.35), rgba(20, 12, 40, 0.65)),
+        url('../images/background.png');
+    background-size: cover;
+    background-position: center;
+    min-height: 720px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: var(--purple);
+}
+
+.site-top .top-text {
+    color: var(--cream);
+    position: relative;
+    max-width: 900px;
+}
+.site-top .mini-title {
+    color: var(--purple);
+    background: var(--lavender);
+    padding: 6px 26px;
+    border-radius: 999px;
+    font-weight: 500;
+    display: inline-block;
+}
+.site-top h1 {
+    font-size: 75px;
+    line-height: 95px;
+    margin: 0;
+}
+.site-top .sub-text {
+    font-size: 18px;
+}
+
+.top-btns {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 28px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--yellow);
+    text-align: center;
+    border: 2px solid var(--yellow);
+    padding: 18px 30px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 800;
+    cursor: pointer;
+}
+.btn-outline {
+    background: var(--purple);
+    color: var(--cream);
+    border: 2px solid var(--lavender);
+}
