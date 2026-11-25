@@ -35,6 +35,14 @@ h1, h2, h3, .btn {
     padding: 5px 70px;
     font-family: var(--headfont);
 }
+.main-menu li:hover {
+    transform: translateY(-2px);
+    border-bottom: 2px solid var(--yellow);
+    transition: transform 0.3s
+}
+.main-menu .current {
+    border-bottom: 2px solid var(--yellow);
+}
 .site-header .nav-logo {
     font-size: 25px;
     font-weight: 700;
@@ -65,7 +73,7 @@ h1, h2, h3, .btn {
         url('../images/background.png');
     background-size: cover;
     background-position: center;
-    min-height: 720px;
+    padding: 300px 20px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -101,7 +109,6 @@ h1, h2, h3, .btn {
     gap: 16px;
     margin-top: 28px;
 }
-
 .btn {
     display: inline-block;
     background: var(--yellow);
@@ -113,6 +120,11 @@ h1, h2, h3, .btn {
     font-size: 17px;
     font-weight: 800;
     cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.btn:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 15px rgba(250, 250, 250, 0.363);
 }
 .btn-outline {
     background: var(--purple);
@@ -123,6 +135,7 @@ h1, h2, h3, .btn {
 /* ----- Menu Section -----*/
 .section-menu {
     padding: 80px 150px;
+    padding-bottom: 150px;
     margin: 0;
     background: var(--cream);
 }
@@ -135,12 +148,12 @@ h1, h2, h3, .btn {
 }
 .menu-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 375px));
+    grid-template-columns: repeat(auto-fit, minmax(280px, 380px));
     gap: 24px;
+    padding: 0px 205px;
 }
 .product {
     background-color: var(--purple);
-    
     border-radius: 20px;
     padding: 14px 14px 20px;
     transition: transform 0.3s, box-shadow 0.3s;
@@ -181,4 +194,67 @@ h1, h2, h3, .btn {
     font-size: 40px;
     line-height: 1;
     color: var(--yellow);
+}
+
+.see-more {
+    text-align: center;
+    gap: 25px;
+    padding: 6px 6px 0;
+}
+.see-more h3 {
+    text-decoration: none;
+}
+
+.section-features {
+    padding: 30px 150px;
+    padding-bottom: 80px;
+    margin: 0;
+    background: var(--lavender);
+}
+.section-features h2 {
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 375px));
+    gap: 30px;
+}
+.feature {
+    text-align: center;
+    background-color: var(--cream);
+    border-radius: 20px;
+    border: 2px solid var(--purple);
+    padding: 25px 14px 14px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.feature:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 30px rgba(37, 25, 59, 0.25);
+}
+.feature-photo {
+    width: 40%;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    color: var(--purple)
+}
+
+.site-footer {
+    border-top: 1px solid var(--lavender);
+    background-color: var(--purple);
+    text-align: center;
+    padding: 30px;
+    padding-bottom: 30px;
+    color: var(--cream);
+}
+.site-footer a {
+    font-family: var(--headfont);
+    font-size: 30px;
+    font-weight: 650;
+}
+.site-footer .logo .l {
+    color: var(--yellow);
+}
+.site-footer .logo .k {
+    color: var(--lavender);
 }
