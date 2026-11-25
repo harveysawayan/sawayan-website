@@ -107,7 +107,7 @@ h1, h2, h3, .btn {
     background: var(--yellow);
     text-align: center;
     border: 2px solid var(--yellow);
-    padding: 18px 30px;
+    padding: 17px 30px;
     border-radius: 999px;
     text-decoration: none;
     font-size: 17px;
@@ -118,4 +118,67 @@ h1, h2, h3, .btn {
     background: var(--purple);
     color: var(--cream);
     border: 2px solid var(--lavender);
+}
+
+/* ----- Menu Section -----*/
+.section-menu {
+    padding: 80px 150px;
+    margin: 0;
+    background: var(--cream);
+}
+.section-menu h2 {
+    font-size: 30px;
+    margin-bottom: 4px;
+}
+.lead {
+    margin-bottom: 32px;
+}
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 375px));
+    gap: 24px;
+}
+.product {
+    background-color: var(--purple);
+    
+    border-radius: 20px;
+    padding: 14px 14px 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.product:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 30px rgba(37, 25, 59, 0.25);
+}
+.product-photo {
+    width: 100%;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    border-radius: 14px;
+    color: var(--purple)
+}
+.product-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    padding: 14px 6px 0;
+}
+
+.product h3 {
+    margin: 0;
+    font-size: 22px;
+    color: var(--yellow);
+    padding-top: 10px;
+    padding-left: 6px;
+}
+.product-info p {
+    margin: 0;
+    font-size: 15px;
+    color: var(--cream);
+}
+.product-info .product-price {
+    font-family: var(--headfont);
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 1;
+    color: var(--yellow);
 }
