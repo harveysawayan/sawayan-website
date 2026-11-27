@@ -1,4 +1,4 @@
-/* ----- Colors and Fonts ----- */
+/* COLORS AND FONTS*/
 :root {
     --purple: #3F2A64;
     --cream: #FFF8EC;
@@ -9,19 +9,70 @@
     --bodyfont: 'Poppins', sans-serif;
 }
 
-/* ----- General ----- */
+/* GENERAL */
 
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
 body {
     margin: 0;
     font-family: var(--bodyfont);
     color: var(--purple);
+    background: var(--cream);
 }
-
 h1, h2, h3, .btn {
     font-family: var(--headfont)
 }
+.container {
+    width: min(1140, 100% - 48%); 
+    margin-inline: auto;
+}
+.section {
+    padding: clamp(60px, 9vw, 100px) 0;
+}
+.section-head {
+    text-align: center;
+    margin-bottom: 44px;
+}
+.mini-top-title {
+    margin: 0 0 6px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 2px;
+}
+.lead {
+    max-width: 450px;
+    margin: 0 auto;
+}
+/* GENERAL BUTTONS */
+.btn {
+    display: inline-block;
+    background: var(--yellow);
+    color: var(--purple);
+    border: 2px solid var(--yellow);
+    padding: 15px 30px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s, background 0.3s, color 0.3s;
+}
+.btn:hover {
+    transform: translateY(-4px); 
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25); 
+}
 
-/* ----- Header/Navigation ----- */
+.btn-outline { 
+    background: rgba(63, 42, 100, 0.85); 
+    color: var(--cream); 
+    border-color: var(--lavender); }
+.btn-outline:hover { 
+    background: var(--lavender); 
+    color: var(--purple); }
+
+/* HEADER/NAVIGATION */
 .site-header {
     position: fixed;
     top: 0;
@@ -32,22 +83,19 @@ h1, h2, h3, .btn {
     align-items: center;
     justify-content: space-between;
     background-color: var(--purple);
-    padding: 5px 70px;
+    padding: 5px max(24px, 4vw);
     font-family: var(--headfont);
 }
-.main-menu li:hover {
-    transform: translateY(-2px);
-    border-bottom: 2px solid var(--yellow);
-    transition: transform 0.3s
-}
-.main-menu .current {
-    border-bottom: 2px solid var(--yellow);
+
+.main-menu a:hover, .main-menu .current a {
+    border-color: var(--yellow);
 }
 .site-header .nav-logo {
+    font-family: var(--headfont);
     font-size: 25px;
     font-weight: 700;
     text-decoration: none;
-    color: var(--cream);   
+    color: var(--cream);
 }
 .site-header .nav-logo .l {
     color: var(--yellow);
@@ -56,24 +104,30 @@ h1, h2, h3, .btn {
     color: var(--lavender);
 }
 .site-header nav a {
+    font-family: var(--headfont);
     font-weight: 600;
     color: var(--cream);
     text-decoration: none;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.25s;
+    padding-bottom: 6px;
 }
 .site-header ul { 
     list-style: none;
     display: flex; 
-    gap: 22px; 
+    gap: 24px;
 }
 
-/* ----- Top of the Site ----*/
+/* TOP OF THE SITE */
 .site-top {
     background: 
         linear-gradient(rgba(20, 12, 40, 0.35), rgba(20, 12, 40, 0.65)),
         url('../images/background.png');
+    min-height: 80vh;
+    min-height: 80svh;
     background-size: cover;
     background-position: center;
-    padding: 300px 20px;
+    padding: 100px 24px 80px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -83,7 +137,6 @@ h1, h2, h3, .btn {
 
 .site-top .top-text {
     color: var(--cream);
-    position: relative;
     max-width: 900px;
 }
 .site-top .mini-title {
@@ -100,41 +153,33 @@ h1, h2, h3, .btn {
     margin: 0;
 }
 .site-top .sub-text {
-    font-size: 18px;
+    font-size: 18px;   
 }
 
 .top-btns {
     display: flex;
     justify-content: center;
     gap: 16px;
-    margin-top: 28px;
-}
-.btn {
-    display: inline-block;
-    background: var(--yellow);
-    text-align: center;
-    border: 2px solid var(--yellow);
-    padding: 17px 30px;
-    border-radius: 999px;
-    text-decoration: none;
-    font-size: 17px;
-    font-weight: 800;
-    cursor: pointer;
-    transition: transform 0.3s, box-shadow 0.3s;
-}
-.btn:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 10px 15px rgba(250, 250, 250, 0.363);
-}
-.btn-outline {
-    background: var(--purple);
-    color: var(--cream);
-    border: 2px solid var(--lavender);
+    margin-top: 30px;
 }
 
-/* ----- Menu Section -----*/
+/* INFO STRIP */
+.info-strip {
+    background: var(--yellow); 
+}
+.info-list-container {
+    display: flex;
+    justify-content: space-between;
+    padding: 18px 0;
+    text-align: center;
+}
+.info-list-container p {
+    margin: 0;
+    flex: 1 1 200px;
+}
+/* MENU SECTION */
 .section-menu {
-    padding: 80px 150px;
+    padding: 80px 100px;
     padding-bottom: 150px;
     margin: 0;
     background: var(--cream);
@@ -148,9 +193,8 @@ h1, h2, h3, .btn {
 }
 .menu-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 380px));
+    grid-template-columns: repeat(auto-fit, minmax(280px, 300px));
     gap: 24px;
-    padding: 0px 205px;
 }
 .product {
     background-color: var(--purple);
