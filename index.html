@@ -2,15 +2,16 @@
 <html lang="en">
     <head>
         <met charset="UTF-8"></met>
-        <title>LunaKit's Bakeshop</title>
+        <title>LunaKit's Bakeshop | Fresh bread, baked under the stars</title>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="">
     </head>
 
     <body>
 
+        <!-- NAVAGATION OF THE WEBSITE -->
         <header class="site-header">
             <a class ="nav-logo" href="index.html"><span class="l">Luna</span><span class="k">Kit's</span> Bakeshop</a>
             <nav class="main-menu">
@@ -24,8 +25,10 @@
                     <li><a href="#contact">Contact Us</a></li>
                 </ul>
             </nav>
+            <a class="btn btn-small nav-btn" href="customcakes.html">Order a cake</a>
         </header>
 
+        <!-- TOP OF THE WEBSITE -->
         <main>
             <section class="site-top" id="home">   
                 <div class="top-text">
@@ -39,64 +42,100 @@
                 </div>
             </section>
 
-            <section class="section-features">
-                <h2>Explore LunaKit  ></h2>
-                <div class="feature-grid">
-                    <div class="feature">
-                        <img class="feature-photo" src="images/feature1.png" alt="feature 1">
-                        <h3>See Menu ></h3>
-                    </div>
-                    <div class="feature">
-                        <img class="feature-photo" src="images/feature2.png" alt="feature2">
-                        <h3>Find a branch ></h3>
-                    </div>
-                    <div class="feature">
-                        <img class="feature-photo" src="images/feature3.png" alt="feature3">
-                        <h3>See Gallery ></h3>
-                    </div>
-                    <div class="feature">
-                        <img class="feature-photo" src="images/feature4.png" alt="feature4">
-                        <h3>Order Now ></h3>
-                    </div>
+            <!-- INFO STRIP -->
+            <section class="info-strip">
+                <div class="info-list-container">
+                    <p><strong>Open 24/7</strong> at every branch</p>
+                    <p><strong>7 branches</strong> accross Northern Mindanao.</p>
+                    <p><strong>Custom cakes</strong> made to order</p>
                 </div>
             </section>
 
+            <!-- SIGNATURE PRODUCTS -->
             <section class="section-menu" id="menu">
-                <h2>Our Menu</h2>
-                <p class="lead">Baked fresh every night, ready by sunrise.</p>
+                <div class="container">
+                    <div class="section-head">
+                        <p class="mini-top-title">FRESH FROM THE OVEN</p>
+                        <h2>Our signature bakes</h2>
+                        <p class="lead">Baked fresh every night, ready by sunrise.</p>
+                    </div>
 
-                
-                <div class="menu-grid">
-                    <div class="product">
-                        <img class="product-photo" src="images/product-1.png" alt="Starry Cheese Pandesal">
-                        <h3>Starry Cheese Pandesal</h3>
-                        <div class="product-info">
-                            <p>Star-shaped bread with a gooey cheese center.</p>
-                            <p class="product-price">₱12</p>
+                    <div class="menu-grid">
+                        <div class="product">
+                            <div class="product-photo-wrap">
+                                <img class="product-photo" src="images/product-1.png" alt="Starry Cheese Pandesal">
+                            </div>
+                            <h3>Starry Cheese Pandesal</h3>
+                            <div class="product-info">
+                                <p>Star-shaped bread with a gooey cheese center.</p>
+                                <p class="product-price">₱12</p>
+                            </div>
+                        </div>
+                        <div class="product">
+                            <div class="product-photo-wrap">
+                                <img class="product-photo" src="images/product-2.png" alt="Luna Paw Buns">
+                            </div>
+                            <h3>Luna Paw Buns</h3>
+                            <div class="product-info">
+                                <p>Soft cream buns shaped like cat paws.</p>
+                                <p class="product-price">₱10</p>
+                            </div>
+                        </div>
+                        <div class="product">
+                            <div class="product-photo-wrap">
+                                <img class="product-photo" src="images/product-3.png" alt="Moonlight Ensaymada">
+                            </div>
+                            <h3>Moonlight Ensaymada</h3>
+                            <div class="product-info">
+                                <p>Butter, cheese, and a sweet glaze on top.</p>
+                                <p class="product-price">₱15</p>
+                            </div>
                         </div>
                     </div>
-                    <div class="product">
-                        <img class="product-photo" src="images/product-2.png" alt="Luna Paw Buns">
-                        <h3>Luna Paw Buns</h3>
-                        <div class="product-info">
-                            <p>Soft cream buns shaped like cat paws.</p>
-                            <p class="product-price">₱10</p>
-                        </div>
-                    </div>
-                    <div class="product">
-                        <img class="product-photo" src="images/product-3.png" alt="Moonlight EnsayMada">
-                        <h3>Moonlight EnsayMada</h3>
-                        <div class="product-info">
-                            <p>Butter, cheese, and a sweet glaze on top.</p>
-                            <p class="product-price">₱15</p>
-                        </div>
+
+                    <div class="see-more">
+                        <a class="btn btn-dark" href="menu.html">See the full menu</a>
                     </div>
                 </div>
-                <div class="see-more">
-                        <h3><a href="menu.html">Discover More of Our Products ></a></h3>
-                    </div>
             </section>
 
+            <!-- EXPLORE -->
+            <section class="section section-explore">
+                <div class="container">
+                    <div class="section-head">
+                        <p class="mini-top-title">Everything in one place</p>
+                        <h2>Explore LunaKit</h2>
+                    </div>
+                    <div class="feature-grid">
+                        <a class="feature" href="menu.html">
+                            <img class="feature-photo" src="images/feature1.png" alt="">
+                            <h3>Menu</h3>
+                            <p>Breads, pastries, and snacks packs</p>
+                            <span class="arrow">→</span>
+                        </a>
+                        <a class="feature" href="branches.html">
+                            <img class="feature-photo" src="images/feature2.png" alt="">
+                            <h3>Branches</h3>
+                            <p>Seven shops, with hours and contacts</p>
+                            <span class="arrow">→</span>
+                        </a>
+                        <a class="feature" href="gallery.html">
+                            <img class="feature-photo" src="images/feature3.png" alt="">
+                            <h3>Gallery</h3>
+                            <p>A peek at what comes out of our ovens</p>
+                            <span class="arrow">→</span>
+                        </a>
+                        <a class="feature" href="customcakes.html">
+                            <img class="feature-photo" src="images/feature4.png" alt="">
+                            <h3>Order</h3>
+                            <p>Send us your custom cake request</p>
+                            <span class="arrow">→</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+        </main>
         <footer class="site-footer">
             <a class="logo"><span class="l">Luna</span><span class="k">Kit's</span> Bakeshop</a>
             <p>Baked fresh, every night.</p>
