@@ -351,6 +351,44 @@ img {
     background: var(--yellow);
 }
 
+.section-cakes {
+    background: var(--purple);
+    color: var(--cream);
+    text-align: center;
+}
+.section-cakes h2 {
+    color: var(--yellow);
+}
+.steps {
+    list-style: none;
+    margin: 36px 0 40px;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 28px;
+}
+.step-num {
+    display: grid;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    margin: 0 auto 10px;
+    border-radius: 50%;
+    background: var(--yellow);
+    color: var(--purple);
+    font-family: var(--headfont);
+    font-weight: 700;
+}
+.steps h3 {
+    font-size: 1.15rem;
+}
+.steps p {
+    margin: 4px 0 0;
+    font-size: 0.9rem;
+    color: var(--lavender);
+}
+
+
 .site-footer {
     border-top: 1px solid var(--lavender);
     background-color: var(--purple);
