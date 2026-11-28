@@ -37,7 +37,7 @@ img {
     max-width: 100%;
 }
 .container {
-    width: min(1100px, 100% - 48px); 
+    width: min(1150px, 100% - 48px); 
     margin-inline: auto;
 }
 .section {
@@ -351,6 +351,7 @@ img {
     background: var(--yellow);
 }
 
+/* CUSTOM CAKES */
 .section-cakes {
     background: var(--purple);
     color: var(--cream);
@@ -388,23 +389,92 @@ img {
     color: var(--lavender);
 }
 
+/* BRANCHES */
 
-.site-footer {
-    border-top: 1px solid var(--lavender);
-    background-color: var(--purple);
-    text-align: center;
-    padding: 30px;
-    padding-bottom: 30px;
+.branches-box {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    gap: clamp(28px, 5vw, 64px);
+    align-items: center;
+}
+.branches-text p:not(.mini-top-title) {
+    margin: 0 0 28px;
+}
+.branches-map {
+    display: block;
+    border: 2px solid var(--purple);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 12px 12px 0 var(--lavender);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.branches-map:hover {
+    transform: translateY(6px);
+    box-shadow: 16px 16px 0 var(--lavender);
+}
+.branches-map img {
+    width: 100%;
+    height: auto;
+}
+
+/* SITE FOOTER */
+.site-footer { 
+    background:
+        linear-gradient(rgba(20, 12, 40, 0.35), rgba(20, 12, 40, 0.65)),
+        url('../images/background.png');
+    background-size: cover;
+    background-position: bottom;
     color: var(--cream);
+    padding-top: 65px;
 }
-.site-footer a {
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr 1fr;
+    gap: 40px;
+}
+.footer-logo {
     font-family: var(--headfont);
-    font-size: 30px;
-    font-weight: 650;
+    font-size: 1.8rem;
+    font-weight: 700;
+    text-decoration: none;
 }
-.site-footer .logo .l {
+.footer-logo .l {
     color: var(--yellow);
 }
-.site-footer .logo .k {
+.footer-logo .k {
     color: var(--lavender);
+}
+.site-footer h3 {
+    font-size: 1.05 rem;
+    color: var(--yellow);
+    margin-bottom: 10px;
+}
+.site-footer ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.site-footer li {
+    margin-bottom: 6px;
+}
+.site-footer a {
+    color: var(--cream);
+    text-decoration: none;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.site-footer li:hover {
+    color: var(--yellow)
+}
+.footer-bottom {
+    margin-top: 40px;
+    padding: 18px 0;
+    border-top: 1px solid rgba(205, 184, 240, 0.25);
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--lavender);
+}
+.footer-bottom p { 
+    margin: 0; 
 }
