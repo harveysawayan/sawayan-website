@@ -312,7 +312,44 @@ img {
     transform: translateX(6px);
 }
 
-
+/* OUR STORY */
+.story {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(30px, 5vw, 65px);
+    align-items: center;
+}
+.story-photo {
+    width: 100%;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 12px 12px 0 var(--lavender);
+}
+.stats {
+    display: flex;
+    gap: 36px;
+    margin: 26px 0;
+}
+.stat strong {
+    display: block;
+    font-family: var(--headfont);
+    font-size: 35px;
+    line-height: 1.1;
+}
+.stat span {
+    font-size: 13px;
+}
+.text-link {
+    color: var(--purple);
+    font-weight: 500;
+    text-decoration: none;
+    border-bottom: 2px solid var(--yellow);
+    transition: background 0.25s;
+}
+.text-link:hover {
+    background: var(--yellow);
+}
 
 .site-footer {
     border-top: 1px solid var(--lavender);
