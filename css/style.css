@@ -628,11 +628,13 @@ img {
 .cake-price-box li:last-child {
     border-bottom: none;
 }
-.cake-price-box .price {
-    font-size: 1.5rem;
+.price {
+    font-size: 1.45rem;
     font-family: var(--headfont);
     font-weight: 700;
-    padding-bottom: 18px;
+}
+.cake-price-box .price {
+    margin: 0 0 18px;
 }
 .custom-card {
     background: var(--purple);
@@ -667,5 +669,58 @@ img {
     font-family: var(--headfont);
     font-size: 2rem;
     font-weight: 700;
+    color: var(--yellow);
+}
+
+/* SNACK PACKS */
+.pack-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 26px;
+}
+.pack {
+    background: var(--lavender);
+    border: 2px solid var(--purple);
+    border-radius: 20px;
+    padding: 28px 24px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.pack:hover {
+    transform: translateY(-8px);
+    box-shadow: 10px 10px 0 var(--purple);
+}
+.pack-count {
+    align-self: flex-start;
+    padding: 3px 12px;
+    border-radius: 999px;
+    background: var(--cream);
+    color: var(--purple);
+    font-family: var(--headfont);
+    font-size: 0.8rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+.pack h3 {
+    margin: 0 0 8px;
+    font-size: 1.35rem;
+}
+.pack p {
+    margin: 0 0 18px;
+    font-size: 0.95rem;
+}
+.pack .price {
+    font-size: 2rem;
+}
+.pack-purple {
+    background: var(--purple);
+    color: var(--cream);
+}
+.pack-purple .pack-count {
+    background: var(--yellow);
+    color: var(--purple);
+}
+.pack-purple h3, .pack-purple .price {
     color: var(--yellow);
 }
