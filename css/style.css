@@ -478,3 +478,48 @@ img {
 .footer-bottom p { 
     margin: 0; 
 }
+
+/* ===== MENU.HTML ====== */
+
+/* TOP OF THE SITE */
+.menu-top {
+    min-height: 320px;
+    padding: 55px 25px 10px;
+}
+.menu-top h1 {
+    font-size: clamp(2.3rem, 5vw, 3.5rem);
+    line-height: 1.2;
+    margin: 5px 0 5px;
+}
+/* MINI NAVIGATION */
+.menu-nav {
+    position: sticky;
+    top: 56px;
+    z-index: 10;
+    background-color: var(--white);
+    border-bottom: 3px solid var(--lavender);
+}
+.menu-nav ul {
+    margin: 0;
+    list-style: none;
+    display: flex;
+    padding: 12px 24px;
+    justify-content: center;
+    gap: 10px;
+}
+.menu-nav a {
+    text-decoration: none;
+    display: inline-block;
+    padding: 5px 20px;
+    border: 2px solid var(--purple);
+    border-radius: 999px;
+    font-family: var(--headfont);
+    font-weight: 700;
+    font-size: 0.90rem;
+    color: var(--purple);
+    transition: background 0.25s, transform 0.2s;
+}
+.menu-nav a:hover {
+    background: var(--yellow);
+    transform: translateY(-2px);
+}
