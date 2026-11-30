@@ -1,36 +1,139 @@
-<!--
-<section class="section" id="custom-cakes">
-                <h2>Custom Cakes</h2>
-                <p>Tell us about your celebration and we'll confirm the details with you.</p>
-                <form class="card">
-                    <label>Your name
-                        <input type="text" name="name" placeholder="Harvey Sawayan" required>
-                    </label>
-                    <label>Mobile number
-                        <input type="tel" name="phone" placeholder="0926 838 3622" required>
-                    </label>
-                    <label> Cake size
-                        <select name="size">
-                            <option>6 inch</option>
-                            <option>8 inch</option>
-                            <option>10 inch</option>
-                        </select>
-                    </label>
-                    <label>Flavor
-                        <select name="flavor">
-                            <option>Chocolate</option>
-                            <option>Vanilla</option>
-                            <option>Ube</option>
-                            <option>Mocha</option>
-                        </select>
-                    </label>
-                    <label>Date needed
-                        <input type="date" name="date" required>
-                    </label>
-                    <label>Design Notes
-                        <textarea name="notes" rows="4" placeholder="Colors, theme, message on the cake"></textarea>
-                    </label>
-                    <button class="btn-cstm-cks" type="submit">Send cake request</button>
-                </form>
-</section>
--->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Custom Cakes | LunaKit's Bakeshop</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+
+    <body>
+    
+        <!-- NAVAGATION OF THE WEBSITE -->
+        <header class="site-header">
+            <a class ="nav-logo" href="index.html"><span class="l">Luna</span><span class="k">Kit's</span> Bakeshop</a>
+            <nav class="main-menu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="branches.html">Branches</a></li>
+                    <li class="current"><a href="customcakes.html">Custom Cakes</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a>About Us</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+
+            <!-- TOP OF THE WEBSITE -->
+            <section class="site-top menu-top">
+                <div class="top-text">
+                    <p class="mini-title">Made to order</p>
+                    <h1>Custom Cakes</h1>
+                    <p class="sub-text">Birthdays, graduations, and sweet milestones baked fresh for your date.</p>
+                </div>
+            </section>
+
+            <!-- START YOUR REQUEST -->
+             <section class="section" id="order-form">
+                <div class="container">
+                    <div class="section-head">
+                        <p class="mini-top-title">START YOUR REQUEST</p>
+                        <h2>Custom cake order form</h2>
+                        <p class="lead">Tell us your size, flavor, design ideas, and pickup date. We'll message you to confirm pricing and availability.</p>
+                    </div>
+
+                    <div class="custom-order-layout">
+                        <form class="cake-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="cake-size">Cake size</label>
+                                    <select id="cake-size" name="cake_size" required>
+                                        <option value="" disabled selected>Choose a size</option>
+                                        <option value="6-inch">6-inch (Good for 6–10 people)</option>
+                                        <option value="8-inch">8-inch (Good for 12–18 people)</option>
+                                        <option value="10-inch">10-inch (Good for 20–30 people)</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="cake-flavor">Cake flavor</label>
+                                    <select id="cake-flavor" name="cake_flavor" required>
+                                        <option value="" disabled selected>Choose a flavor</option>
+                                        <option value="ube-&-cream">Ube & Cream</option>
+                                        <option value="rich-chocolate-fudge">Rich Chocolate Fudge</option>
+                                        <option value="mocha-buttercream">Mocha Buttercream</option>
+                                        <option value="vanilla-&-cream">Classic Vanilla & Cream</option>
+                                    </select>
+                                </div>
+                            
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="pickup-branch">Pickup branch</label>
+                                    <select id="pickup-branch" name="pickup_branch" required>
+                                        <option value="" disabled selected>Choose a branch</option>
+                                        <option value="valencia-city">Valencia City (Main branch)</option>
+                                        <option value="malaybalay-city">Malaybalay City</option>
+                                        <option value="maramag">Maramag</option>
+                                        <option value="quezon">Quezon</option>
+                                        <option value="don-carlos">Don Carlos</option>
+                                        <option value="manolo-fortich">Manolo Fortich</option>
+                                        <option value="cagayan-de-oro">Cagayan de Oro</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="date-needed">Date needed</label>
+                                    <input type="date" id="date-needed" name="date_needed" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="design-notes">Design notes & cake message</label>
+                                <textarea id="design-notes" name="design_notes" rows="4" placeholder="Theme, colors, topper ideas, or the greeting to write on the cake..." required></textarea>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="customer-name">Your name</label>
+                                    <input type="text" id="customer-name" name="customer_name" placeholder="Full name" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="contact-info">Contact number or Facebook</label>
+                                    <input type="text" id="contact-info" name="contact_info" placeholder="09XX XXX XXXX or FB name" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="customer-email">Email address (optional)</label>
+                                <input type="email" id="customer-email" name="customer_email" placeholder="you@example.com">
+                            </div>  
+
+                            <button type="submit" class="btn btn-dark form-submit">Send cake request</button>           
+                            
+                        </form>
+
+                        <div class="cake-guide-card">
+                            <span class="mini-top-title-box">Sizing & Info</span>
+                            <h3>How ordering works</h3>
+                            <p>Custom cakes start at <strong>₱450</strong> depending on size, flavor, and design details.</p>
+                            <ul class="guide-list">
+                                <li><strong>6-inch:</strong> Small birthdays & intimate get-togethers</li>
+                                <li><strong>8-inch:</strong> Family celebrations & graduations</li>
+                                <li><strong>10-inch:</strong> Big parties & group events</li>
+                            </ul>
+                            <p class="guide-note">Please submit requests at least 2–3 days ahead when possible so we can prep your design fresh.</p>
+                        </div>
+                    </div>
+                </div>
+             </section>
+
+        </main>
+    </body>

@@ -783,3 +783,88 @@ img {
     border-left: 2px solid var(--purple);
     order: 2;
 }
+
+/* ====== CUSTOMCAKES.HTML ====== */
+.custom-order-layout {
+    display: grid;
+    grid-template-columns: 1.45fr 1fr;
+    gap: 35px;
+}
+.cake-form {
+    background: var(--white);
+    border: 2px solid var(--purple);
+    border-radius: 20px;
+    padding: 32px;
+    box-shadow: 10px 10px 0 var(--lavender);
+}
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 18px;
+}
+.form-group label {
+    font-family: var(--headfont);
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--purple);
+}
+.form-group input, .form-group select, .form-group textarea {
+    border: 2px solid var(--purple);
+    border-radius: 12px;
+    padding: 12px 14px;
+    background: var(--cream);
+    font-family: var(--bodyfont);
+    font-family: var(--bodyfont);
+}
+
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+    outline: none;
+    background: var(--white);
+    box-shadow: 0 0 0 3px var(--yellow);
+}
+.form-submit {
+    width: 100%;
+}
+.cake-guide-card {
+    align-self: start;
+    background: var(--purple);
+    color: var(--cream);
+    border-radius: 20px;
+    padding: 32px 28px;
+    box-shadow: 10px 10px 0 var(--lavender);
+}
+.cake-guide-card h3 {
+    font-size: 1.6rem;
+    color: var(--yellow);
+    margin: 10px 0 10px;
+}
+.cake-guide-card p {
+    margin: 0 0 16px;
+    font-size: 0.95rem;
+}
+.guide-list {
+    list-style: none;
+    margin: 0 0 18px;
+    padding: 0;
+    border-top: 1px dashed var(--cream);
+}
+.guide-list li {
+    padding: 10px 0;
+    border-bottom: 1px dashed var(--cream);
+    font-size: 0.9rem;
+    color: var(--lavender);
+}
+.guide-list strong {
+    color: var(--yellow);
+}
+.guide-note {
+    margin: 0;
+    font-size: 0.85rem;
+    color: var(--lavender);
+}
