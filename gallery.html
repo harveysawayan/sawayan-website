@@ -1,16 +1,207 @@
-<!--
-<section class="section" id="gallery">
-                <h2>Gallery</g2>
-                <p class>A peek at what comes out of our ovens.</p>
-                <div class="grid gallery">
-                    <div class="tile">Photo Placeholder</div>
-                    <div class="tile">Photo Placeholder</div>
-                    <div class="tile">Photo Placeholder</div>
-                    <div class="tile">Photo Placeholder</div>
-                    <div class="tile">Photo Placeholder</div>
-                    <div class="tile">Photo Placeholder</div>
-                    <div class="tile">Photo Placeholder</div>
-                    <div class="tile">Photo Placeholder</div>
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Gallery | LunaKit's Bakeshop</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+
+    <body>
+        <!-- NAVAGATION OF THE WEBSITE -->
+        <header class="site-header">
+            <a class ="nav-logo" href="index.html"><span class="l">Luna</span><span class="k">Kit's</span> Bakeshop</a>
+            <nav class="main-menu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="branches.html">Branches</a></li>
+                    <li><a href="customcakes.html">Custom Cakes</a></li>
+                    <li class="current"><a href="gallery.html">Gallery</a></li>
+                    <li><a>About Us</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+
+            <!-- TOP OF THE WEBSITE -->
+            <section class="site-top menu-top">
+                <div class="top-text">
+                    <p class="mini-title">Visual Highlights</p>
+                    <h1>Photo Gallery</h1>
+                    <p class="sub-text">Signature products, daily bakes, custom cakes, and our bakeshop spaces.</p>
                 </div>
-</section>
--->
+            </section>
+
+            <!-- CATEGORY BAR -->
+            <nav class="menu-nav">
+                <ul>
+                    <li><a href="#signature-gallery">Signature</a></li>
+                    <li><a href="#bread-pastries-gallery">Bread & Pastries</a></li>
+                    <li><a href="#custom-cakes-gallery">Custom Cakes</a></li>
+                    <li><a href="#shop-gallery">Shop & Interiors</a></li>
+                </ul>
+            </nav>
+
+            <!-- SIGNATURE PRODUCTS-->
+            <section class="section" id="signature-gallery">
+                <div class="container">
+                    <div class="section-head">
+                        <p class="mini-top-title">FRESH FROM THE OVEN</p>
+                        <h2>Signature products</h2>
+                        <p class="lead">Our three signature bakes, baked fresh every night.</p>
+                    </div>
+
+                    <div class="gallery-grid">
+                        <div class="gallery-card">
+                            <img src="images/product-1.png" alt="Starry Cheese Pandesal">
+                        </div>
+                        <div class="gallery-card">
+                            <img src="images/product-2.png" alt="Luna Paw Buns">
+                        </div>
+                        <div class="gallery-card">
+                            <img src="images/product-3.png" alt="Moonlight Ensaymada">
+                        </div>
+                    </div>
+                </div> 
+            </section>
+
+            <!-- BREADS & PASTRIES -->
+            <section class="section section-alt" id="bread-pastries-gallery">
+                <div class="container">
+                    <div class="section-head">
+                        <p class="mini-top-title">DAILY FAVORITES</p>
+                        <h2>Breads & pastries</h2>
+                        <p class="lead">Warm breads and sweet pastries ready by sunrise.</p>
+                    </div>
+
+                    <div class="gallery-grid">
+                        <div class="gallery-card">
+                            <img src="images/bread1.jpg" alt="Pandesal">
+                        </div>
+                        <div class="gallery-card">
+                            <img src="images/bread2.jpg" alt="Spanish Bread">
+                        </div>
+                        <div class="gallery-card">
+                            <img src="images/bread3.jpg" alt="Cheese Bread">
+                        </div>
+                        <div class="gallery-card">
+                            <img src="images/bread4.jpg" alt="Loaf Bread">
+                        </div>
+                        <div class="gallery-card">
+                            <img src="images/bread5.jpg" alt="Pan de Coco">
+                        </div>
+                        <div class="gallery-card">
+                            <img src="images/bread6.jpg" alt="Monay">
+                        </div>
+                        <div class="gallery-card">
+                            <img src="images/pastry1.jpg" alt="Egg Pie">
+                        </div>
+                        <div class="gallery-card">
+                            <img src="images/pastry2.jpg" alt="Cinnamon Roll">
+                        </div>
+                        <div class="gallery-card">
+                            <img src="images/pastry3.jpg" alt="Ube Cheese Roll">
+                        </div>
+                        <div class="gallery-card">
+                            <img src="images/pastry4.jpg" alt="Banana Bread">
+                        </div>
+                        <div class="gallery-card">
+                            <img src="images/pastry5.jpg" alt="Brownie">
+                        </div>
+                        <div class="gallery-card">
+                            <img src="images/pastry6.jpg" alt="Pineapple Turnover">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CUSTOM CAKES -->
+            <section class="section" id="custom-cakes-gallery">
+                <div class="container">
+                    <div class="section-head">
+                        <p class="mini-top-title">MADE TO ORDER</p>
+                        <h2>Custom cakes</h2>
+                        <p class="lead">Celebration cakes crafted for birthdays, milestones, and special occasions.</p>
+                    </div>
+                    
+                    <div class="gallery-grid gallery-grid-cakes">
+                        <div class="gallery-card cake-gallery-card">
+                            <img src="images/custom1.png" alt="Custom birthday cake">
+                        </div>
+                        <div class="gallery-card cake-gallery-card">
+                            <img src="images/custom2.png" alt="Custom celebration cake">
+                        </div>
+                        <div class="gallery-card cake-gallery-card">
+                            <img src="images/custom3.png" alt="Custom chocolate cake">
+                        </div>
+                        <div class="gallery-card cake-gallery-card">
+                            <img src="images/custom4.jpg" alt="Custom event cake">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SHOP AND INTERIORS -->
+            <section class="section setion-alt" id="shop-gallery">
+                <div class="container">
+                    <div class="section-head">
+                        <p class="mini-top-title">STOREFRONT &amp; SPACE</p>
+                        <h2>Shop and interiors</h2>
+                        <p class="lead">Interior shots coming soon as we update our branch photo collection.</p>
+                    </div>
+
+                    <div class="gallery-grid shop-gallery-grid">
+                        <div class="gallery-card shop-gallery-card">
+                            <img src="images/shop1.jpg" alt="Shop from the outside">
+                        </div>
+                        <div class="gallery-card shop-gallery-card">
+                            <img src="images/shop2.jpg" alt="Shop interior 1">
+                        </div>
+                        <div class="gallery-card shop-gallery-card">
+                            <img src="images/shop3.jpg" alt="Shop interior 2">
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- SITE FOOTER -->
+        <footer class="site-footer" id="contact">
+            <div class="container footer-grid">
+                <div>
+                    <a class="footer-logo" href="index.html"><span class="l">Luna</span><span class="k">Kit's</span> Bakeshop</a>
+                    <p>Baked fresh, every night.</p>
+                </div>
+                <div>
+                    <h3>Explore</h3>
+                    <ul>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="branches.html">Branches</a></li>
+                        <li><a href="customcakes.html">Custom Cakes</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Contact us</h3>
+                    <ul>
+                        <li>Open 24/7</li>
+                        <li>Facebook: LunaKit's Bakeshop</li>
+                        <li>lunakitsbakeshop@gmail.com</li>
+                    </ul>
+                </div>
+            </div>    
+            <div class="container footer-bottom">
+                <p>A site created for LunaKit's Bakeshop</p>
+            </div>
+        </footer>
+    </body>
+</html>

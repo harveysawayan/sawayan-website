@@ -41,7 +41,10 @@ img {
     margin-inline: auto;
 }
 .section {
-    padding: clamp(80px, 9vw, 100px) 0;
+    padding-top: 70px;
+    padding-bottom: clamp(80px, 9vw, 100px);
+    padding-left: 0;
+    padding-right: 0;
 }
 .section-head {
     text-align: center;
@@ -872,6 +875,9 @@ img {
 }
 
 /* PAST CUSTOM CAKES GALLERY */
+.yellow-top {
+    border-top: 5px solid var(--yellow);
+}
 .past-cakes-gallery-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -909,4 +915,42 @@ img {
     padding-top: 14px;
     font-size: 1.15rem;
     line-height: 0.4;
+}
+
+/* ====== GALLERY ======*/
+
+/* SIGNATURE PRODUCTS */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+}
+.gallery-card {
+    background-color: var(--cream);
+    border: 2px solid var(--purple);
+    border-radius: 20px;
+    overflow: hidden;
+    aspect-ratio: 10 / 7;
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.gallery-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 8px 8px 0 var(--purple);
+}
+
+/* CUSTOM CAKES */
+.gallery-grid-cakes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.cake-gallery-card {
+    aspect-ratio: 10 / 9;
+}
+
+/* SHOP AND INTERIOR */
+.shop-gallery-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.shop-gallery-card {
+    aspect-ratio: 17 / 9;
 }
