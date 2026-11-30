@@ -445,7 +445,7 @@ img {
     color: var(--lavender);
 }
 .site-footer h3 {
-    font-size: 1.05 rem;
+    font-size: 1.05rem;
     color: var(--yellow);
     margin-bottom: 10px;
 }
@@ -464,7 +464,7 @@ img {
     margin: 0;
     padding: 0;
 }
-.site-footer li:hover {
+.site-footer li a:hover {
     color: var(--yellow)
 }
 .footer-bottom {
@@ -723,4 +723,63 @@ img {
 }
 .pack-purple h3, .pack-purple .price {
     color: var(--yellow);
+}
+
+/* ====== BRANCHES.HTML ====== */
+
+/* BIG MAP */
+.map-section {
+    border-top: 5px solid var(--yellow);
+}
+.map-frame {
+    max-width: 700px;
+    margin: 0 auto;
+    border: 2px solid var(--purple);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 12px 12px 0 var(--lavender);
+}
+.map-note {
+    text-align: center;
+    margin: 34px 0 0;
+}
+
+/* BRANCH LIST */
+.branch-list {
+    display: grid;
+    gap: 30px;
+}
+.branch-item {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    background: var(--cream);
+    border: 2px solid var(--purple);
+    border-radius: 20px;
+    overflow: hidden;
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+.branch-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 8px 8px 0 var(--purple);
+}
+.branch-photo {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 16/10;
+    object-fit: cover;
+    border-right: 2px solid var(--purple);
+}
+.branch-info {
+    align-self: center;
+    padding: 28px 36px;
+}
+.branch-info h3 {
+    font-size: 1.6rem;
+}
+.branch-item:nth-child(even) {
+    grid-template-columns: 1fr 1.4fr;
+}
+.branch-item:nth-child(even) .branch-photo {
+    border-left: 2px solid var(--purple);
+    order: 2;
 }
