@@ -785,6 +785,8 @@ img {
 }
 
 /* ====== CUSTOMCAKES.HTML ====== */
+
+/* CUSTOM CAKE ORDER FORM */
 .custom-order-layout {
     display: grid;
     grid-template-columns: 1.45fr 1fr;
@@ -867,4 +869,44 @@ img {
     margin: 0;
     font-size: 0.85rem;
     color: var(--lavender);
+}
+
+/* PAST CUSTOM CAKES GALLERY */
+.past-cakes-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 26px;
+}
+.past-cake-card {
+    background: var(--cream);
+    border: 2px solid var(--purple);
+    border-radius: 20px;
+    overflow: hidden;
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+.past-cake-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 8px 8px 0 var(--purple);
+}
+.past-cake-photo-box {
+    border-bottom: 2px solid var(--purple);
+    overflow: hidden;
+}
+.past-cake-photo {
+    width: 100%;
+    object-fit: cover;
+    aspect-ratio: 9 / 8;
+    transition: transform 0.45s;
+}
+.past-cake-card:hover .past-cake-photo {
+    transform: scale(1.05);
+}
+.past-cake-info {
+    padding: 14px 20px 8px;
+    font-size: 0.88rem;
+}
+.past-cake-info h3 {
+    padding-top: 14px;
+    font-size: 1.15rem;
+    line-height: 0.4;
 }
