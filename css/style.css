@@ -107,6 +107,7 @@ img {
     background-color: var(--purple);
     padding: 10px max(24px, 4vw);
     font-family: var(--headfont);
+    border-bottom: 0.5px solid var(--lavender);
 }
 .main-menu a:hover, .main-menu .current a {
     border-color: var(--yellow);
@@ -268,10 +269,7 @@ img {
 .section-explore {
     background: var(--lavender);
 }
-.section-features h2 {
-    font-size: 30px;
-    margin-bottom: 30px;
-}
+
 .feature-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
@@ -953,4 +951,41 @@ img {
 }
 .shop-gallery-card {
     aspect-ratio: 17 / 9;
+}
+
+/* ====== ABOUT.HTML ====== */
+
+/* BEHIND THE NAME */
+
+.behind-the-name-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 24px;
+}
+.behind-the-name {
+    color: var(--purple);
+    display: block;
+    text-align: center;
+    background-color: var(--cream);
+    border-radius: 20px;
+    border: 2px solid var(--purple);
+    padding: 25px 18px 22px;
+    transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+    text-decoration: none;
+}
+.behind-the-name:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 30px rgba(37, 25, 59, 0.25);
+    background: var(--white);
+}
+
+.behind-the-name h3 {
+    font-size: 20px;
+}
+.behind-the-name p {
+    margin: 4px 0 8px;
+    font-size: 14px;
+}
+.behind-the-name .mini-top-title-box {
+    margin-bottom: 10px;
 }
