@@ -1002,6 +1002,51 @@ img {
 
 /* -- Reused the CSS of 'Custom cake order form' from the 'Custom Cakes' page. */
 
+.contact-form {
+    box-shadow: 10px 10px 0 var(--cream);
+}
 .contact-send-btn {
     padding-top: 40px;
 }
+
+/* SOCIAL MEDIA */
+
+.socials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 24px;
+}
+.social {
+    color: var(--yellow);
+    display: block;
+    text-align: center;
+    background-color: var(--purple);
+    border-radius: 20px;
+    padding: 25px 18px 22px;
+    transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+    text-decoration: none;
+}
+.social:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 15px var(--lavender);
+}
+
+.social h3 {
+    font-size: 1.5rem;
+}
+.social p {
+    margin: 4px 0 8px;
+    font-size: 1rem;
+    color: var(--lavender);
+}
+
+.social-photo {
+    height: 50px;
+    width: auto;
+    margin: 15px auto 15px;
+}
+
+.social:hover .arrow {
+    transform: translateX(6px);
+}
+
