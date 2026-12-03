@@ -957,6 +957,10 @@ img {
 
 /* BEHIND THE NAME */
 
+/* HOW IT STARTED */
+
+/* -- Reused the CSS of 'Our Story' section from the 'Menu' page. -- */
+
 .behind-the-name-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
@@ -988,4 +992,16 @@ img {
 }
 .behind-the-name .mini-top-title-box {
     margin-bottom: 10px;
+}
+
+/* WHO WE BAKED FOR */
+
+/* -- Reused the CSS of 'Snack packs' section from the 'Menu' page. -- */
+
+/* ====== ABOUT.HTML ====== */
+
+/* -- Reused the CSS of 'Custom cake order form' from the 'Custom Cakes' page. */
+
+.contact-send-btn {
+    padding-top: 40px;
 }
