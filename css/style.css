@@ -1087,3 +1087,63 @@ img {
     transform: translateX(6px);
 }
 
+/* ====== STARS AND CATS (small decorations) ====== */
+
+/* The cat picture on the LunaKit logo header and footer */
+.nav-pic {
+    display: inline-block;
+    width: 32px;
+    height: auto;
+    vertical-align: -6px;
+}
+
+/* The cat on the top of the footer */
+.footer-cat {
+    position: absolute;
+    right: 9%;
+    bottom: 100%;
+    width: 58px;
+    height: auto;
+}
+.site-footer {
+    position: relative;
+}
+
+/* starting here: used ::before and ::after for the images to be added here instead on html for faster code edit */
+
+/* The paw icon on buttons */
+.btn::before {
+    content: "";
+    background-image: url('../images/paw-purple.svg');
+    background-position: center;
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    margin-right: 8px;
+    vertical-align: -4px;
+}
+.btn-outline::before {
+    display: none;
+}
+.btn-dark::before {
+    background-image: url('../images/paw-yellow.svg');
+}
+
+/* The star, paw, star under every centered section heading */
+.section-head h2::after {
+    content: "";
+    background: url('../images/divider-purple.svg');
+    background-position: center;
+    margin: 12px auto 12px;
+    display: block;
+    width: 96px;
+    height: 24px;
+    
+}
+.section-alt,
+.section-explore {
+    background-image: url('../images/stars-light.svg');
+}
+.section-cakes {
+    background-image: url('../images/stars-dark.svg');
+}
