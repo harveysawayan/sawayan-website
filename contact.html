@@ -8,6 +8,7 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="css/style.css">
+        <script src="js/script.js"></script>
     </head>
 
     <body>
@@ -48,7 +49,7 @@
                     </div>
 
                     <div class="custom-order-layout">
-                        <form class="cake-form contact-form">
+                        <form class="cake-form contact-form" onsubmit="return submitMessage()" action="https://formsubmit.co/harveysawayan@gmail.com" method="POST" target="_blank">
                             <div class="form-row">
                                 <div class="form-group">
                                     <label for="name">Your name</label>
@@ -56,7 +57,7 @@
                                 </div>
                                 <div class="form-group">
                                     <label for="name">Email</label>
-                                    <input type="text" id="email" name="email" placeholder="harveysawayan@gmail.com" required>
+                                    <input type="email" id="email" name="email" placeholder="harveysawayan@gmail.com" required>
                                 </div>
                             </div>
 
@@ -138,6 +139,16 @@
 
                 </div>
             </section>
+
+            <!-- FORM SUBMIT OVERLAY -->
+
+            <div id="submit-overlay" class="submit-overlay">
+                <div class="overlay-box">
+                    <h3>Message Received!</h3>
+                    <p id="overlay-message">Thank you for reaching out to LunaKit's Bakeshop! We have received your message and appreciate you taking the time to write to us. Our team will review your note and get back to you as soon as possible.</p>
+                    <button type="button" onclick="closeOverlay()">Got it!</button>
+                </div>
+            </div>
 
         </main>
 
