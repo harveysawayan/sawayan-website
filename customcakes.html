@@ -53,11 +53,13 @@
                     </div>
 
                     <div class="custom-order-layout">
-                        <form class="cake-form" onsubmit="return submitMessage()" action="https://formsubmit.co/harveysawayan@gmail.com" method="POST" target="_blank">
+                        <form class="cake-form" action="https://formsubmit.co/harveysawayan@gmail.com" method="POST" target="_blank">
+                            <input type="hidden" name="_subject" value="New custom cake request - LunaKit's Bakeshop">
+                            <input type="hidden" name="_next" value="https://harveysawayan.github.io/sawayan-website/customcakes.html#submit-overlay">
                             <div class="form-row">
                                 <div class="form-group">
                                     <label for="cake-size">Cake size</label>
-                                    <select id="cake-size" name="cake_size" required>
+                                    <select id="cake-size" name="Cake Size" required>
                                         <option value="" disabled selected>Choose a size</option>
                                         <option value="6-inch">6-inch (Good for 6–10 people)</option>
                                         <option value="8-inch">8-inch (Good for 12–18 people)</option>
@@ -67,7 +69,7 @@
 
                                 <div class="form-group">
                                     <label for="cake-flavor">Cake flavor</label>
-                                    <select id="cake-flavor" name="cake_flavor" required>
+                                    <select id="cake-flavor" name="Cake Flavor" required>
                                         <option value="" disabled selected>Choose a flavor</option>
                                         <option value="ube-&-cream">Ube & Cream</option>
                                         <option value="rich-chocolate-fudge">Rich Chocolate Fudge</option>
@@ -81,7 +83,7 @@
                             <div class="form-row">
                                 <div class="form-group">
                                     <label for="pickup-branch">Pickup branch</label>
-                                    <select id="pickup-branch" name="pickup_branch" required>
+                                    <select id="pickup-branch" name="Pickup Branch" required>
                                         <option value="" disabled selected>Choose a branch</option>
                                         <option value="valencia-city">Valencia City (Main branch)</option>
                                         <option value="malaybalay-city">Malaybalay City</option>
@@ -94,34 +96,34 @@
                                 </div>
                                 <div class="form-group">
                                     <label for="date-needed">Date needed</label>
-                                    <input type="date" id="date-needed" name="date_needed" required>
+                                    <input type="date" id="date-needed" name="Date Needed" required>
                                 </div>
                             </div>
 
                             <div class="form-group">
                                 <label for="design-notes">Design notes & cake message</label>
-                                <textarea id="design-notes" name="design_notes" rows="4" placeholder="Theme, colors, topper ideas, or the greeting to write on the cake..." required></textarea>
+                                <textarea id="design-notes" name="Design Notes" rows="4" placeholder="Theme, colors, topper ideas, or the greeting to write on the cake..." required></textarea>
                             </div>
 
                             <div class="form-row">
                                 <div class="form-group">
                                     <label for="customer-name">Your name</label>
-                                    <input type="text" id="customer-name" name="customer_name" placeholder="Full name" required>
+                                    <input type="text" id="customer-name" name="Customer Name" placeholder="Full name" required>
                                 </div>
 
                                 <div class="form-group">
                                     <label for="contact-info">Contact number or Facebook</label>
-                                    <input type="text" id="contact-info" name="contact_info" placeholder="09XX XXX XXXX or FB name" required>
+                                    <input type="text" id="contact-info" name="Phone or Facebook" placeholder="09XX XXX XXXX or FB name" required>
                                 </div>
                             </div>
 
                             <div class="form-group">
                                 <label for="customer-email">Email address (optional)</label>
-                                <input type="email" id="customer-email" name="customer_email" placeholder="you@example.com">
+                                <input type="email" id="customer-email" name="Custom Email" placeholder="you@example.com">
                             </div>  
 
                             <button type="submit" class="btn btn-dark form-submit">Send cake request</button>           
-                            
+
                         </form>
 
                         <div class="cake-guide-card">

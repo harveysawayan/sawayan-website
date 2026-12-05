@@ -928,6 +928,9 @@ img {
     align-items: center;
     z-index: 100;
 }
+.submit-overlay:target {
+    display: flex;
+}
 .overlay-box {
     background-color: var(--cream);
     color: var(--purple);
