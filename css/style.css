@@ -143,6 +143,69 @@ img {
     margin: 0;
     padding: 0;
 }
+/* SITE FOOTER */
+.site-footer { 
+    background:
+        linear-gradient(rgba(20, 12, 40, 0.35), rgba(20, 12, 40, 0.65)),
+        url('../images/background.png');
+    background-size: cover;
+    background-position: bottom;
+    color: var(--cream);
+    padding-top: 65px;
+}
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr 1fr;
+    gap: 40px;
+}
+.footer-logo {
+    font-family: var(--headfont);
+    font-size: 1.8rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+.footer-logo .l {
+    color: var(--yellow);
+}
+.footer-logo .k {
+    color: var(--lavender);
+}
+.site-footer h3 {
+    font-size: 1.05rem;
+    color: var(--yellow);
+    margin-bottom: 10px;
+}
+.site-footer ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.site-footer li {
+    margin-bottom: 6px;
+}
+.site-footer a {
+    color: var(--cream);
+    text-decoration: none;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.site-footer li a:hover {
+    color: var(--yellow)
+}
+.footer-bottom {
+    margin-top: 40px;
+    padding: 18px 0;
+    border-top: 1px solid rgba(205, 184, 240, 0.25);
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--lavender);
+}
+.footer-bottom p { 
+    margin: 0; 
+}
+
+/* ====== INDEX.HTML ====== */
 
 /* TOP OF THE SITE */
 .site-top {
@@ -174,12 +237,12 @@ img {
     display: inline-block;
 }
 .site-top h1 {
-    font-size: 75px;
-    line-height: 95px;
+    font-size: clamp(2.2rem, 9vw, 4.7rem);
+    line-height: 1.2;
     margin: 0;
 }
 .site-top .sub-text {
-    font-size: 18px;   
+    font-size: 1.15rem;   
 }
 
 .top-btns {
@@ -420,68 +483,6 @@ img {
     height: auto;
 }
 
-/* SITE FOOTER */
-.site-footer { 
-    background:
-        linear-gradient(rgba(20, 12, 40, 0.35), rgba(20, 12, 40, 0.65)),
-        url('../images/background.png');
-    background-size: cover;
-    background-position: bottom;
-    color: var(--cream);
-    padding-top: 65px;
-}
-.footer-grid {
-    display: grid;
-    grid-template-columns: 1.6fr 1fr 1fr;
-    gap: 40px;
-}
-.footer-logo {
-    font-family: var(--headfont);
-    font-size: 1.8rem;
-    font-weight: 700;
-    text-decoration: none;
-}
-.footer-logo .l {
-    color: var(--yellow);
-}
-.footer-logo .k {
-    color: var(--lavender);
-}
-.site-footer h3 {
-    font-size: 1.05rem;
-    color: var(--yellow);
-    margin-bottom: 10px;
-}
-.site-footer ul {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-}
-.site-footer li {
-    margin-bottom: 6px;
-}
-.site-footer a {
-    color: var(--cream);
-    text-decoration: none;
-    list-style: none;
-    margin: 0;
-    padding: 0;
-}
-.site-footer li a:hover {
-    color: var(--yellow)
-}
-.footer-bottom {
-    margin-top: 40px;
-    padding: 18px 0;
-    border-top: 1px solid rgba(205, 184, 240, 0.25);
-    text-align: center;
-    font-size: 0.85rem;
-    color: var(--lavender);
-}
-.footer-bottom p { 
-    margin: 0; 
-}
-
 /* ===== MENU.HTML ====== */
 
 .section-alt {
@@ -510,9 +511,10 @@ img {
     margin: 0;
     list-style: none;
     display: flex;
-    padding: 13px 0 12px;
+    flex-wrap: wrap;
+    padding: 13px 12px 12px;
     justify-content: center;
-    gap: 10px;
+    gap: 8px 10px;
 }
 .menu-nav a {
     text-decoration: none;
@@ -535,7 +537,7 @@ img {
 
 .menu-card-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr));
     gap: 18px 22px;
 }
 .menu-product-card {
@@ -823,6 +825,7 @@ img {
     background: var(--cream);
     font-family: var(--bodyfont);
     font-family: var(--bodyfont);
+    font-size: 16px;
 }
 
 .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
@@ -877,7 +880,7 @@ img {
 }
 .past-cakes-gallery-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 450px), 1fr)); 
     gap: 26px;
 }
 .past-cake-card {
@@ -956,7 +959,7 @@ img {
 /* SIGNATURE PRODUCTS */
 .gallery-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr));
     gap: 15px;
 }
 .gallery-card {
@@ -975,7 +978,7 @@ img {
 
 /* CUSTOM CAKES */
 .gallery-grid-cakes {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 450px), 1fr));
 }
 .cake-gallery-card {
     aspect-ratio: 10 / 9;
@@ -983,7 +986,7 @@ img {
 
 /* SHOP AND INTERIOR */
 .shop-gallery-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr));
 }
 .shop-gallery-card {
     aspect-ratio: 17 / 9;
@@ -1147,3 +1150,133 @@ img {
 .section-cakes {
     background-image: url('../images/stars-dark.svg');
 }
+
+/* ====== PHONE AND TABLETT (smaller screens) ====== */
+
+@media (max-width: 800px) {
+
+    /* 2 and 3 columns layout became one */
+    .story,
+    .branches-box,
+    .cake-layout,
+    .custom-order-layout,
+    .form-row,
+    .footer-grid,
+    .branch-item,
+    .branch-item:nth-child(even) {
+        grid-template-columns: 1fr;
+    }
+
+    /* branches photos to top */
+    .branch-photo,
+    .branch-item:nth-child(even) .branch-photo {
+        order: 0;
+        border-left: none;
+        border-right: none;
+        border-bottom: 2px solid var(--purple);
+    }
+
+    /* site navigation */
+    .site-header {
+        flex-direction: column;
+        gap: 4px;
+        padding: 6px 12px;
+        line-height: 1.5;
+    }
+    .site-header .nav-logo {
+        font-size: 16px;
+    }
+    .site-header ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0px 15px;
+    }
+    .site-header nav a {
+        font-size: 13px;
+        padding-bottom: 3px;
+    }
+    .nav-pic {
+        width: 22px;
+        margin-right: 4px;
+    }
+
+    /* buttons */
+    .btn {
+        font-size: 10px;
+        padding: 10px 20px 10px;
+    }
+    .btn::before {
+        width: 15px;
+        height: 15px;
+        margin-right: 4px;
+    }
+
+    /* site-top */
+    .site-top {
+        padding-top: 50px;
+    }
+    .menu-top {
+        padding-top: 100px;
+    }
+    .site-top .sub-text {
+        font-size: 15px;
+    }    
+    .home-mini-title {
+        font-size: 10px;
+    } 
+
+    /* menu and gallery mini navagation */
+    .menu-nav {
+        top: 80px;
+        padding: 0px 12px;
+    }
+    .menu-nav ul {
+        line-height: 1;
+    }
+    .menu-nav a {
+        padding: 5px 12px;
+        font-size: 10px;
+    }
+      
+    /* menu products */
+    .menu-product-body h3 { 
+        font-size: 13px;
+    }
+    .menu-product-body .price {
+        font-size: 14px;
+    }
+    .menu-product-body p {
+        font-size: 10px;
+    }
+
+    /* Formss */
+    .form-group label {
+        font-size: 0.9rem;
+    }
+    .form-group input, .form-group select, .form-group textarea {
+        border-radius: 12px;
+        font-size: 12px;
+    }
+    .form-group {
+        margin-bottom: 5px;
+    }
+    .cake-form {
+        padding: 12px;
+        box-shadow: 8px 8px 0 var(--lavender);
+    }
+
+    /* custom cake gallery */
+    .past-cake-info h3 {
+        line-height: 1.3;
+    }
+    .past-cake-info {
+        text-align: center;
+    }
+
+    .contact-form {
+        padding: 12px;
+        box-shadow: 8px 8px 0 var(--cream);
+    }
+}
+    
+    
