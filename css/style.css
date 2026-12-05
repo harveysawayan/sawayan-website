@@ -1202,8 +1202,8 @@ img {
 
     /* buttons */
     .btn {
-        font-size: 10px;
-        padding: 10px 20px 10px;
+        font-size: 12px;
+        padding: 10px 15px 10px;
     }
     .btn::before {
         width: 15px;
@@ -1234,8 +1234,8 @@ img {
         line-height: 1;
     }
     .menu-nav a {
-        padding: 5px 12px;
-        font-size: 10px;
+        padding: 5px 10px;
+        font-size: 12px;
     }
       
     /* menu products */
@@ -1276,6 +1276,13 @@ img {
     .contact-form {
         padding: 12px;
         box-shadow: 8px 8px 0 var(--cream);
+    }
+
+    /* Info strip */
+
+    .info-list-container {
+        padding: 10px;
+        font-size: 12px;
     }
 }
     
