@@ -268,7 +268,7 @@ img {
     flex: 1 1 200px;
 }
 
-/* MENU/SIGNATURE PRODUCTS SECTION */
+/* MENU AND SIGNATURE PRODUCTS SECTION */
 .menu-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -416,6 +416,10 @@ img {
 .text-link:hover {
     background: var(--yellow);
 }
+
+/* PROMOS AND ANNOUNCEMENTS */
+
+/* Reused the CSS codes of 'Behind the name' section on the 'About us' page */
 
 /* CUSTOM CAKES */
 .section-cakes {
