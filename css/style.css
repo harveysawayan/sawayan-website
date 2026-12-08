@@ -1001,13 +1001,12 @@ img {
 
 /* ====== ABOUT.HTML ====== */
 
-/* BEHIND THE NAME */
 
 /* HOW IT STARTED */
 
 /* -- Reused the CSS of 'Our Story' section from the 'Menu' page. -- */
 
-
+/* BEHIND THE NAME */
 .behind-the-name-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
